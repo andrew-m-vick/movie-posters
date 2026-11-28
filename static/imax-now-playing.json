@@ -1,8 +1,12 @@
 {
-  "title": "The Hunger Games: Sunrise on the Reaping",
+  "title": "The Further Mis-Adventures of Cliff Booth",
   "year": 2026,
-  "release_date": "2026-11-20",
+  "release_date": "2026-11-25",
   "recent": [
+    {
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "release_date": "2026-11-25"
+    },
     {
       "title": "The Hunger Games: Sunrise on the Reaping",
       "release_date": "2026-11-20"
@@ -30,14 +34,6 @@
     {
       "title": "Death Whisperer: Saming the Werebeast",
       "release_date": "2026-09-30"
-    },
-    {
-      "title": "Avengers: Endgame Encore",
-      "release_date": "2026-09-25"
-    },
-    {
-      "title": "The Paradise",
-      "release_date": "2026-09-24"
     }
   ],
   "source": "wikipedia"
